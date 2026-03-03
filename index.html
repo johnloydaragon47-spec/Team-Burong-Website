@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUMSS | Voices of Change</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f9f9ff;
+    overflow-x:hidden;
+}
+
+/* Decorative Floating Shapes */
+
+.shape{
+    position:absolute;
+    border-radius:50%;
+    opacity:0.2;
+    z-index:0;
+}
+
+.shape1{
+    width:300px;
+    height:300px;
+    background:#6a0dad;
+    top:-100px;
+    left:-100px;
+}
+
+.shape2{
+    width:200px;
+    height:200px;
+    background:gold;
+    bottom:-80px;
+    right:-80px;
+}
+
+.shape3{
+    width:150px;
+    height:150px;
+    background:#4b0082;
+    top:50%;
+    left:80%;
+}
+
+/* HERO SECTION */
+
+header{
+    position:relative;
+    height:100vh;
+    background:linear-gradient(135deg,#4b0082,#6a0dad);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    z-index:2;
+}
+
+header p{
+    font-size:20px;
+    margin:20px 0;
+    z-index:2;
+}
+
+.btn{
+    padding:12px 25px;
+    margin:10px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+    z-index:2;
+}
+
+.btn-primary{
+    background:gold;
+    color:#4b0082;
+}
+
+.btn-primary:hover{
+    transform:scale(1.1);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#4b0082;
+}
+
+/* WAVE DESIGN */
+
+.wave{
+    position:relative;
+    margin-top:-5px;
+}
+
+.wave svg{
+    display:block;
+}
+
+/* SECTION STYLING */
+
+section{
+    padding:100px 10%;
+    position:relative;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    font-family:'Playfair Display',serif;
+    color:#4b0082;
+    margin-bottom:50px;
+}
+
+/* Glass Cards */
+
+.glass{
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Grid Cards */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:5px;
+    background:linear-gradient(to right,#4b0082,gold);
+    top:0;
+    left:0;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+}
+
+.card h3{
+    color:#4b0082;
+    margin-bottom:15px;
+}
+
+/* Decorative Quote Section */
+
+.quote{
+    background:linear-gradient(135deg,#6a0dad,#4b0082);
+    color:white;
+    text-align:center;
+    padding:80px 10%;
+    font-size:22px;
+    font-style:italic;
+}
+
+/* Footer */
+
+footer{
+    background:#4b0082;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+
+<header>
+    <h1>HUMSS – Voices of Change</h1>
+    <p>Empowering Thinkers. Inspiring Leaders. Transforming Society.</p>
+    <div>
+        <a href="#about" class="btn btn-primary">Discover HUMSS</a>
+        <a href="#topic" class="btn btn-secondary">Explore Advocacy</a>
+    </div>
+</header>
+
+<div class="wave">
+<svg viewBox="0 0 1440 200">
+<path fill="#f9f9ff" fill-opacity="1"
+d="M0,96L60,117.3C120,139,240,181,360,181.3C480,181,600,139,720,122.7C840,107,960,117,1080,122.7C1200,128,1320,128,1380,128L1440,128L1440,320L0,320Z"></path>
+</svg>
+</div>
+
+<section id="about">
+    <h2 class="section-title">What is HUMSS?</h2>
+    <div class="glass">
+        <p>
+            The Humanities and Social Sciences strand develops critical thinkers who understand culture,
+            politics, communication, and human behavior. HUMSS prepares students for careers in law,
+            psychology, journalism, education, and public service.
+        </p>
+    </div>
+</section>
+
+<section id="topic">
+    <h2 class="section-title">Social Awareness in the Digital Age</h2>
+
+    <div class="features">
+        <div class="card">
+            <h3>🗳 Public Opinion</h3>
+            <p>Analyzing how information shapes beliefs and national discussions.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Media Literacy</h3>
+            <p>Understanding responsible digital citizenship and critical evaluation.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Cultural Identity</h3>
+            <p>Exploring traditions, diversity, and global perspectives.</p>
+        </div>
+
+        <div class="card">
+            <h3>✊ Youth Activism</h3>
+            <p>Empowering students to advocate for meaningful change.</p>
+        </div>
+    </div>
+</section>
+
+<div class="quote">
+    “HUMSS students are not just learners — they are future lawmakers,
+    educators, psychologists, and leaders shaping tomorrow’s society.”
+</div>
+
+<footer>
+    <p>© 2026 HUMSS | Voices of Change | Designed with Creativity & Leadership</p>
+</footer>
+
+</body>
+</html>
+Sent
